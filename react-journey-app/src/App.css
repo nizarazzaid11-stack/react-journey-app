@@ -1,0 +1,37 @@
+body { margin: 0; font-family: system-ui, sans-serif; color: #1b1b1b; background: #fafafa; }
+.app { max-width: 720px; margin: 0 auto; padding: 1rem; }
+h2 { text-align: center; }
+
+/* StudentProfile & StudentList */
+.student-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; }
+.student-profile { text-align: center; }
+.student-list .student-profile { border: 1px solid #e2e2e2; border-radius: 12px; padding: 1rem; background: #fff; }
+.student-profile h3 { margin: 0.5rem 0 0.25rem; }
+.student-profile p { margin: 0.1rem 0; color: #555; }
+.avatar { width: 64px; height: 64px; margin: 0 auto; border-radius: 50%; background: #3b63e8; color: #fff; font-size: 1.8rem; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+
+/* TP6 - Student Voting */
+.student-voting { margin-top: 2.5rem; }
+.candidates { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+.candidate-card { border: 2px solid #ddd; border-radius: 12px; padding: 1rem; text-align: center; background: #fff; transition: border-color 0.2s, box-shadow 0.2s; }
+.candidate-leading { border-color: #d4a017; box-shadow: 0 0 0 3px #f7e3a1; }
+
+.vote-count { font-size: 2.5rem; font-weight: 700; margin: 0.5rem 0 0; }
+.vote-count span { font-size: 1rem; font-weight: 400; color: #666; }
+.leading-badge { color: #a37700; font-weight: 600; margin: 0.25rem 0; }
+
+.vote-actions { display: flex; gap: 0.5rem; justify-content: center; margin-top: 0.75rem; }
+.vote-actions button, .vote-summary button { padding: 0.5rem 1rem; border: 1px solid #3b63e8; border-radius: 8px; background: #fff; color: #3b63e8; font-weight: 600; cursor: pointer; }
+.vote-actions button:first-child { background: #3b63e8; color: #fff; }
+.vote-actions button:hover:not(:disabled), .vote-summary button:hover:not(:disabled) { filter: brightness(0.92); }
+button:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.vote-bar { display: flex; height: 18px; margin: 1.25rem 0; border-radius: 999px; overflow: hidden; background: #eee; }
+.vote-bar-a { background: #3b63e8; transition: width 0.4s ease; }
+.vote-bar-b { background: #e8b84b; transition: width 0.4s ease; }
+
+.vote-summary { text-align: center; }
+.vote-summary .tie { color: #a37700; font-weight: 700; }
+
+@media (max-width: 520px) { .candidates { grid-template-columns: 1fr; } }
